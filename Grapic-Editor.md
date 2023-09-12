@@ -77,5 +77,7 @@
 ![code5](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/3b6612b5-dd4a-48bd-b14d-fecf5f7d9e4a)
 
 
+## 스냅 기능
 
+`transformer`의 외부에 위치한 모든 객체에 대해서, x와 y 좌표의 시작점, 중앙점, 그리고 끝점을 확인합니다. 이 객체의 어떠한 좌표라도 목표 좌표와 5픽셀 이내로 가까워지면, 해당 객체는 그 위치에 고정됩니다.
 
