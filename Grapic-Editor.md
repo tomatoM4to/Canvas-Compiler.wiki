@@ -52,5 +52,6 @@
    
 3. **Transformer에 오브젝트 연결**:
    - 클릭한 단일 객체를 바로 `transformer` 객체에 연결합니다. 이를 통해 사용자는 선택된 객체에 대한 변형(크기 변경, 회전 등)을 쉽게 수행할 수 있게 됩니다.
+
 ![code3](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/bafcdfbe-b5f3-4dcc-a4d4-eb673d3899c6)
 
