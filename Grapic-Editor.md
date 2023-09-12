@@ -55,3 +55,26 @@
 
 ![code3](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/bafcdfbe-b5f3-4dcc-a4d4-eb673d3899c6)
 
+
+## 삭제
+
+1. **'contextmenu' 이벤트 바인딩**:
+   - Konva 스테이지에 'contextmenu' (우클릭) 이벤트를 추가하였습니다.
+   - 우클릭 시, 브라우저의 기본 메뉴가 표시되는 것을 방지했습니다.
+   - 이벤트 대상이 Konva 스테이지라면 추가적인 로직을 중단하였습니다.
+   - 그렇지 않은 경우, `context.updatePos()`를 호출하여 컨텍스트 메뉴의 위치와 표시 상태를 조정하였습니다.
+
+2. **'click' 이벤트 바인딩**:
+   - 전역 `window` 객체에 클릭 이벤트를 바인딩하였습니다.
+   - 클릭 발생 시, 컨텍스트 메뉴를 숨기는 `context.displayNone()` 함수를 호출하였습니다.
+
+3. **객체 삭제 이벤트 추가**:
+   - content 템플릿의 버튼에 이벤트를 바인딩하였습니다.
+   - 이 이벤트는 `konva.transformer` 내부의 모든 객체를 삭제하는 작업을 수행하였습니다.
+
+![code4](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/110837dd-1dbb-4fd5-848b-d59ba4c9dfc6)
+![code5](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/3b6612b5-dd4a-48bd-b14d-fecf5f7d9e4a)
+
+
+
+
