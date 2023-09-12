@@ -1,6 +1,6 @@
 ## Object 수정
 
-**위치**: `Component/Command/Cursor.ts`
+[위치 이동](https://github.com/tomatoM4to/Canvas-Compiler/blob/main/src/components/command/Cursor.ts)
 
 ### 기능 설명:
 
@@ -20,6 +20,9 @@
 
 
 ## 다중 셀렉팅 기능
+
+[위치 이동](https://github.com/tomatoM4to/Canvas-Compiler/blob/main/src/components/command/Cursor.ts)
+
 
 ### 선택 영역 내에서 교차하는 모양 찾기 방법:
 
@@ -42,6 +45,8 @@
 
 ## 단일 셀렉팅 기능
 
+[위치 이동](https://github.com/tomatoM4to/Canvas-Compiler/blob/main/src/components/command/Cursor.ts)
+
 ### 클릭한 오브젝트를 통한 단일 객체 선택:
 
 1. **클릭한 오브젝트 식별**:
@@ -57,6 +62,9 @@
 
 
 ## 삭제
+
+[위치 이동](https://github.com/tomatoM4to/Canvas-Compiler/blob/main/src/components/command/Context.ts)
+[위치 이동](https://github.com/tomatoM4to/Canvas-Compiler/blob/main/src/components/ContextTemplate.ts)
 
 1. **'contextmenu' 이벤트 바인딩**:
    - Konva 스테이지에 'contextmenu' (우클릭) 이벤트를 추가하였습니다.
@@ -78,6 +86,8 @@
 
 
 ## 스냅 기능
+
+[위치 이동](https://github.com/tomatoM4to/Canvas-Compiler/blob/main/src/components/command/Snap.ts)
 
 `transformer`의 외부에 위치한 모든 객체에 대해서, x와 y 좌표의 시작점, 중앙점, 그리고 끝점을 확인합니다. 이 객체의 어떠한 좌표라도 목표 좌표와 5픽셀 이내로 가까워지면, 해당 객체는 그 위치에 고정됩니다.
 
