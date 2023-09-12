@@ -36,4 +36,5 @@
 
 4. **UI 업데이트**:
    - UI는 선택된 영역 및 변형된 모양에 따라 즉시 업데이트되어야 합니다. 선택 및 변형이 완료된 후, 화면에 반영됩니다.
+
 ![code2](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/4caaf41d-6cd3-4092-8e82-7a6278b675e4)
