@@ -73,6 +73,7 @@
    - 이 이벤트는 `konva.transformer` 내부의 모든 객체를 삭제하는 작업을 수행하였습니다.
 
 ![code4](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/110837dd-1dbb-4fd5-848b-d59ba4c9dfc6)
+
 ![code5](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/3b6612b5-dd4a-48bd-b14d-fecf5f7d9e4a)
 
 
