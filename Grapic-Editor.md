@@ -17,15 +17,23 @@
 각 이벤트에 따른 동작이나 반응은 해당 `Cursor.ts` 파일 내에서 정의하고 처리하게 됩니다.
 ![code1](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/45b01d18-aa07-491b-bbd8-3667f5214a2d)
 
-다중 셀렉팅
-선택 영역과 교차하는 모양 찾기:
 
-선택 영역의 경계 상자를 가져옵니다 (getClientRect()).
-선택 영역과 교차하는 모든 'rect' 모양을 필터링합니다. Konva.Util.haveIntersection 함수를 사용하여 교차 여부를 확인합니다.
-Transformer에 노드 할당:konvaState.transfomer.nodes(selected);를 사용하여 선택된 모양들을 transformer에 연결합니다. 이를 통해 사용자가 선택한 모양들을 변형할 수 있게 됩니다.
-UI 업데이트:
 
-canvasEditorUi.stageEditor와 canvasEditorUi.shapeEditor는 UI 요소를 참조하는 것으로 보입니다.
-만약 stageEditor가 존재하면, "cc-canvas-compiler-display-none" 클래스를 제거하여 해당 요소를 표시합니다.
-만약 shapeEditor가 존재하면, "cc-canvas-compiler-display-none" 클래스를 추가하여 해당 요소를 숨깁니다.
-Component/Command/Cursor.ts 에 정의되어 있습니다.
+## 다중 셀렉팅 기능
+
+### 선택 영역 내에서 교차하는 모양 찾기 방법:
+
+1. **선택 영역의 경계 상자 구하기**:
+   - 사용자가 선택한 영역 내의 경계 상자 정보를 `getClientRect()` 함수를 통해 획득합니다. 이 함수는 선택 영역의 위치와 크기 정보를 반환합니다.
+
+2. **'rect' 모양 필터링**:
+   - 선택된 영역과 교차하는 모든 'rect' 모양을 식별합니다.
+   - `Konva.Util.haveIntersection` 함수를 사용해 해당 영역과 각 'rect' 모양의 교차 여부를 확인합니다. 만약 교차하는 'rect' 모양이 있다면, 이를 선택 목록에 추가합니다.
+
+3. **Transformer에 노드 연결**:
+   - `konvaState.transfomer.nodes(selected);` 코드를 사용하여, 선택된 'rect' 모양들을 transformer 객체에 할당합니다.
+   - 이 과정을 통해 사용자는 선택된 모양들에 대한 변형(크기 변경, 회전 등)을 쉽게 수행할 수 있게 됩니다.
+
+4. **UI 업데이트**:
+   - UI는 선택된 영역 및 변형된 모양에 따라 즉시 업데이트되어야 합니다. 선택 및 변형이 완료된 후, 화면에 반영됩니다.
+
