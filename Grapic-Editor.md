@@ -38,3 +38,19 @@
    - UI는 선택된 영역 및 변형된 모양에 따라 즉시 업데이트되어야 합니다. 선택 및 변형이 완료된 후, 화면에 반영됩니다.
 
 ![code2](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/4caaf41d-6cd3-4092-8e82-7a6278b675e4)
+
+
+## 단일 셀렉팅 기능
+
+### 클릭한 오브젝트를 통한 단일 객체 선택:
+
+1. **클릭한 오브젝트 식별**:
+   - 사용자가 클릭한 오브젝트를 식별합니다.
+   
+2. **Stage 및 Transformer 객체 여부 확인**:
+   - 만약 사용자가 클릭한 오브젝트가 'stage'나 'transformer' 객체가 아니라면, 단일 객체가 클릭된 것으로 판단합니다.
+   
+3. **Transformer에 오브젝트 연결**:
+   - 클릭한 단일 객체를 바로 `transformer` 객체에 연결합니다. 이를 통해 사용자는 선택된 객체에 대한 변형(크기 변경, 회전 등)을 쉽게 수행할 수 있게 됩니다.
+![code3](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/bafcdfbe-b5f3-4dcc-a4d4-eb673d3899c6)
+
