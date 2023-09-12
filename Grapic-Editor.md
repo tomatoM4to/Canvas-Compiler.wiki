@@ -27,8 +27,8 @@
    - 사용자가 선택한 영역 내의 경계 상자 정보를 `getClientRect()` 함수를 통해 획득합니다. 이 함수는 선택 영역의 위치와 크기 정보를 반환합니다.
 
 2. **'rect' 모양 필터링**:
-   - 선택된 영역과 교차하는 모든 'rect' 모양을 식별합니다.
-   - `Konva.Util.haveIntersection` 함수를 사용해 해당 영역과 각 'rect' 모양의 교차 여부를 확인합니다. 만약 교차하는 'rect' 모양이 있다면, 이를 선택 목록에 추가합니다.
+   - 선택된 영역과 교차하는 모든 이름이 'rect'인 오브젝트를 식별합니다.
+   - `Konva.Util.haveIntersection` 함수를 사용해 해당 영역과 각 'rect' 오브젝트의 교차 여부를 확인합니다. 만약 교차하는 'rect' 오브젝트 있다면, 이를 선택 목록에 추가합니다.
 
 3. **Transformer에 노드 연결**:
    - `konvaState.transfomer.nodes(selected);` 코드를 사용하여, 선택된 'rect' 모양들을 transformer 객체에 할당합니다.
@@ -36,4 +36,4 @@
 
 4. **UI 업데이트**:
    - UI는 선택된 영역 및 변형된 모양에 따라 즉시 업데이트되어야 합니다. 선택 및 변형이 완료된 후, 화면에 반영됩니다.
-
+![code2](https://github.com/tomatoM4to/Canvas-Compiler/assets/106623315/4caaf41d-6cd3-4092-8e82-7a6278b675e4)
